@@ -117,3 +117,12 @@ This repository is under active development and iterative cleanup. The project i
 - This project was developed for academic/system implementation purposes.
 - Some modules are intentionally practical over perfect while we continue improving structure and consistency.
 - Feedback and cleanup suggestions are welcome.
+
+## Contributions
+
+- **GUI Design**: Designed the graphical user interface of MediLog, including the pages and layout of the system.
+- **Research**: Helped research the background and related studies used in the project.
+- **Paper**: Helped write the project paper.
+- **Documentation**: Helped write the project documentation.
+
+Co-developed with Z-fikazo369 and LadyChristaine.
